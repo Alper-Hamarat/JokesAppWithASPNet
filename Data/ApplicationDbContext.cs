@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
+using JokesAppWithASPNet.Models;
 
 namespace JokesAppWithASPNet.Data
 {
@@ -9,5 +10,6 @@ namespace JokesAppWithASPNet.Data
             : base(options)
         {
         }
+        public DbSet<JokesAppWithASPNet.Models.Joke> Joke { get; set; } = default!;
     }
 }
